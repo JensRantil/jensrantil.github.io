@@ -65,6 +65,14 @@ preference towards [not using the latest and coolest tech][boring-tech]. Further
 [no-spa]: https://www.thoughtworks.com/radar/techniques/spa-by-default
 [google-sre-simplicity]: https://sre.google/sre-book/simplicity/
 
+But [simplicity is rarely awarded][awarded] for, and this is problematic. If you
+to build a culture of simplicity, you need to create a culture of rewarding for
+it. Saying no should be a perfectly valid alternative to any initiative. On the
+other hand, building a space rocket when you need an airplane should _not_ be
+rewarded.
+
+[awarded]: https://commandcenter.blogspot.com/2023/12/simplicity.html
+
 Further, I am a big believer in simple solutions programming-wise; Boring code
 is good code. This is mainly why I have had a growing fondness for [the Go
 programming language][golang] for the past few years.
